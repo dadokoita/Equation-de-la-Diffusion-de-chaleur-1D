@@ -1,4 +1,4 @@
-# Équation de la Chaleur 1D — TP Méthodes Numériques (LU3ME008)
+# Équation de la Chaleur 1D —  Méthodes Numériques (LU3ME008)
 
 ## 📝 Description
 Ce projet contient les codes sources des travaux pratiques du module **LU3ME008 — Mathématiques/Méthodes numériques 2**. 
